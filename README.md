@@ -36,8 +36,5 @@
 
 <div align="center">
     <img src="./github-metrics.svg" alt="Metrics of @chuanghiduoc" width="771" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=chuanghiduoc&show_icons=true&locale=en&layout=compact" alt="chuanghiduoc" style="height: 175px;" />
-    <img src="https://github-readme-stats.vercel.app/api?username=chuanghiduoc&show_icons=true&locale=en" alt="chuanghiduoc" style="height: 175px;" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=chuanghiduoc&" alt="chuanghiduoc" style="height: 175px;" />
 </div>
 
